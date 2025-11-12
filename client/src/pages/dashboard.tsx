@@ -191,7 +191,7 @@ export default function Dashboard() {
     <div className="space-y-6">
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div>
-          <h1 className="text-2xl font-semibold">Dashboard</h1>
+          <h1 className="text-2xl font-semibold">DashboardTest</h1>
           <p className="text-sm text-muted-foreground">Overview of your sales performance</p>
         </div>
         <div className="flex items-center gap-2">
