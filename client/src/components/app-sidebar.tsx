@@ -131,7 +131,7 @@ export function AppSidebar() {
 
   //todo: remove mock functionality - replace with actual branding data from storage
   const [branding, setBranding] = useState({
-    companyName: "IT Solutions CRM",
+    companyName: "IT Solutions CR",
     edition: "Enterprise Edition",
   });
 
